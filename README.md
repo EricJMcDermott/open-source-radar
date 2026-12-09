@@ -198,6 +198,7 @@ Thank you to everyone who has made the radar better:
 - [@Pratham2511](https://github.com/Pratham2511): pinned ruff in CI ([#184](https://github.com/TanbirRamim/open-source-radar/pull/184))
 - [@akash-yadav03](https://github.com/akash-yadav03): render missing-data test ([#183](https://github.com/TanbirRamim/open-source-radar/pull/183))
 - [@abhinavrastogi2627](https://github.com/abhinavrastogi2627): tests for the /claim matcher ([#189](https://github.com/TanbirRamim/open-source-radar/pull/189))
+- [@EricJMcDermott](https://github.com/EricJMcDermott): Corepack setup for Node.js 25+ ([#811](https://github.com/TanbirRamim/open-source-radar/pull/811))
 - [@Golden007-prog](https://github.com/Golden007-prog): keep the list in view after filtering ([#190](https://github.com/TanbirRamim/open-source-radar/pull/190))
 - [@githarshil](https://github.com/githarshil): Spanish translation of chapter 8 ([#194](https://github.com/TanbirRamim/open-source-radar/pull/194))
 - [@cc0006-coder](https://github.com/cc0006-coder): shared /claim matcher ([#195](https://github.com/TanbirRamim/open-source-radar/pull/195))
