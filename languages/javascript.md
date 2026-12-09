@@ -7,7 +7,7 @@ Open JavaScript issues: [JavaScript issue list](../issues/by-language/javascript
 ## Setup
 
 - Install Node.js with a version manager such as [fnm](https://github.com/Schniz/fnm) or nvm, using the version in `.nvmrc`, `.node-version` or `engines` in `package.json`.
-- Run `corepack enable` so the project's pinned package manager (`packageManager` in `package.json`: npm, pnpm or Yarn) is used automatically.
+- Use the package manager specified by the project. If it uses Corepack for pnpm or Yarn, check `corepack --version` first. Node.js 25 and later no longer bundle it, so if the command is missing, [install a Corepack release compatible with your Node.js version](https://github.com/nodejs/corepack#how-to-install). Then run `corepack enable` to use the version pinned in `package.json`.
 
 ## Common commands
 

@@ -6,7 +6,7 @@ Open TypeScript issues: [TypeScript issue list](../issues/by-language/typescript
 
 ## Setup
 
-- Same setup as [JavaScript](javascript.md): Node.js from the version file, then `corepack enable`.
+- Follow the [JavaScript setup](javascript.md#setup) for the project's Node.js version and package manager.
 
 ## Common commands
 

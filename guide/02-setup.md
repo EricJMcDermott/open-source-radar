@@ -72,7 +72,7 @@ Install the toolchain for the project you choose, using the version the project 
 Version managers make this painless:
 
 - **Several languages:** [mise](https://mise.jdx.dev) or [asdf](https://asdf-vm.com)
-- **Node.js:** [fnm](https://github.com/Schniz/fnm) or nvm, plus `corepack enable` for pnpm and Yarn
+- **Node.js:** [fnm](https://github.com/Schniz/fnm) or nvm. See the [JavaScript quickstart](../languages/javascript.md#setup) for pnpm, Yarn and Corepack setup.
 - **Python:** [uv](https://docs.astral.sh/uv/) (`uv python install 3.12`)
 - **Rust:** [rustup](https://rustup.rs)
 - **Go:** the official installer, or your package manager; Go downloads newer toolchains itself when `go.mod` asks for one
